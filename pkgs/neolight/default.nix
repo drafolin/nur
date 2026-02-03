@@ -92,7 +92,6 @@ xkeyboard_config.overrideAttrs (old: {
   '';
 
   meta = {
-    maintainers = with lib.maintainers; [ drafolin ];
     homepage = "https://github.com/mihi314/neolight";
     description = "Neolight is a fork of the XKB layout for programming based on Neo";
     license = lib.licenses.gpl3Plus;
